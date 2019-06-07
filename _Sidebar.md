@@ -3,4 +3,5 @@
     * [Actually Additions](https://github.com/TagnumElite/ProjectE-Integration/wiki/Supported-Mods#actually-additions)
     * [Extended Crafting](https://github.com/TagnumElite/ProjectE-Integration/wiki/Supported-Mods#extended-crafting)
 3. [Integration](https://github.com/TagnumElite/ProjectE-Integration/wiki/Integration)
-4. Credits
+4. [Troubleshooting](https://github.com/TagnumElite/ProjectE-Integration/wiki/Troubleshooting)
+5. Credits
